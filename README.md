@@ -1,7 +1,7 @@
-# PixelSpoof
+# TabletSpoof
 
-## What is PixelSpoof?
-PixelSpoof is a module for LSPosed that lets you spoof all device-specific properties of your device, selectively for individual apps, to a high end Pixel device (Currently Pixel 8 Pro(husky) and Pixel 9 Pro(caiman))
+## What is TabletSpoof?
+TabletSpoof is a module for LSPosed that lets you spoof all device-specific properties of your device, selectively for individual apps, to a Galaxy Tab S10 Ultra (Wi-Fi)
 
 ## How to install
 ### Prerequisites
@@ -13,10 +13,10 @@ To use this module you must have one of the following (latest versions):
 You must also have [LSPosed](https://github.com/mywalkb/LSPosed_mod) installed
 
 ### Installation
-- Download the latest APK of PixelSpoof from the [releases section](https://github.com/RisenID/PixelSpoof/releases) and install it like any normal APK.
+- Download the latest APK of TabletSpoof from the [releases section](https://github.com/jjhitel/TabletSpoof/releases) and install it like any normal APK.
 - Now open the LSPosed Manager and go to "Modules".
-- PixelSpoof should now appear in that list.
-- Click on PixelSpoof and enable the module by flipping the switch at the top that says "Enable module".
+- TabletSpoof should now appear in that list.
+- Click on TabletSpoof and enable the module by flipping the switch at the top that says "Enable module".
 - Next, tick all the apps that you want to spoof details for and reboot your phone afterwards.
 - Once rebooted, you should be able to successfully open your apps.
 
